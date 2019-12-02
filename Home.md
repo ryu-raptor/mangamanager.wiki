@@ -4,4 +4,4 @@ Welcome to the mangamanager wiki!
 * Overview
 * Installation
 * Usage
-* Command manual
+* [Command manual](https://github.com/ryu-raptor/mangamanager/wiki/Command-Manual)
