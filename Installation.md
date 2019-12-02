@@ -24,7 +24,9 @@ $ luarocks --local install ./md5-1.1-0.rockspec
 ```
 
 ### Install mangamanager
+
 1. Clone a repository.
+
 ```
 $ cd [your installation directory]
 $ git clone https://github.com/ryu-raptor/mangamanager
@@ -32,6 +34,7 @@ $ git clone https://github.com/ryu-raptor/luapp
 ```
 
 2. Generate bootstrap script
+
 On the directory above.
 ```
 $ cd luapp
@@ -39,6 +42,7 @@ $ ./genluapp.sh ../mangamanager manga
 ```
 
 3. Install mangamanager
+
 Now following directory hierarchy.
 ```
 .
@@ -59,6 +63,7 @@ $ mv mangamanager [local bin directory]/manga
 ```
 
 4. Testing
+
 Check whether app works.
 ```
 $ cd mangamanager/test
